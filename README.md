@@ -1,2 +1,2 @@
 # CS-Final-Lab
-# Capstone project of cs
+# Capstone Project Of CS
